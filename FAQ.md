@@ -1,5 +1,6 @@
 #### — This is cheating, your website must be accessed from any platform, any system, any browser.
 We are all about graceful degradation for many years now, we just want to give you a tool on your arsenal where you:
+
 1 — You, the developer. Can decide what's outdated for the specific project you are about to publish. This is not a rigid rule for any website and depends on the project and it's target. If you can do a fully functional website across on all browsers: great, if not you can inform the users that they won't see what they should and that they must upgrade it. If they ignore it they will remember it later. The most important thing is that you decide when to warn them that they should update the browser. If it makes sense to the functionality you need, warn them and give them the possibility to update. 
 
 2 — You, the user. The website points them to the most recent version of the most commons browsers. The website is not for the developer, that's the plugin, the website it's the most simple interface we could came up with. 
