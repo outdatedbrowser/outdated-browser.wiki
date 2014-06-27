@@ -37,7 +37,10 @@ It's humor ;) This tool was thought to the desktop browser community because the
 #### — Translations
 Translate the content to other languages is already in our plans. Soon we’ll put it online, we hope you can help us improve this plugin and the project website.
 
- 
-Enjoy and feel free to give us your opinion on how we can do this better, or what we are doing wrong on Github. 
+
+***
+
+
+##### Enjoy and feel free to give us your opinion on how we can do this better, or what we are doing wrong on Github. 
 
 
