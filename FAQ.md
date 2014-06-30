@@ -38,6 +38,10 @@ It's humor ;) This tool was thought to the desktop browser community because the
 Translate the content to other languages is already in our plans. Soon we’ll put it online, we hope you can help us improve this plugin and the project website.
 
 
+#### — Minified  files
+We recommend the use of the outdatedBrowser.min.css and outdatedBrowser.min.js files for Production, but we have at your disposal the unminify versions: outdatedBrowser.css and outdatedBrowser.js
+
+
 ***
 
 
