@@ -36,8 +36,8 @@ It's humor ;) This tool was thought to the desktop browser community because the
 
 #### — Translations
 The translation is finally available for anyone who is willing to participate: <br>
-Plugin — use the branch feature/languages
-Website — use the branch feature/WEBSITE_languages
+Plugin — use the branch feature/languages<br>
+Website — use the branch feature/WEBSITE_languages<br>
 We'll keep you posted as soon as we have languages available!
 
 #### — Minified  files
