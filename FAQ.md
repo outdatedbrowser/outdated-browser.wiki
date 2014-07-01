@@ -6,10 +6,6 @@ We are all about graceful degradation for many years now, we just want to give y
 2 — You, the user. The website points them to the most recent version of the most commons browsers. The website is not for the developer, that's the plugin, the website it's the most simple interface we could came up with. 
 
 
-#### — Why isn't Opera for Linux in the Outdated website?
-The Linux version development of Opera has stopped in the version 12, so it's an outdated browser. We know that the new version is almost out, we will add the link when the version is public.
-
-
 #### — What about all the other Browsers that are not listed?
 This tool doesn't try to cover all the available options of browsers, it's just a simplified website for the less techsavvy people: The clients that say "How Do I Do That" when you ask them to clean the cache of the browser or to update the browser. More options mean less focus so we decided to include all the browsers with >3% usage.
 
@@ -37,12 +33,14 @@ It's humor ;) This tool was thought to the desktop browser community because the
 #### — Translations
 The translation is finally available for anyone who is willing to participate: <br>
 Plugin — use the branch feature/languages<br>
-Website — use the branch feature/WEBSITE_languages<br>
+Website — use the branch feature/languages-website<br>
 We'll keep you posted as soon as we have languages available!
 
 #### — Minified  files
 We recommend the use of the outdatedBrowser.min.css and outdatedBrowser.min.js files for Production, but we have at your disposal the unminify versions: outdatedBrowser.css and outdatedBrowser.js
 
+<!--#### — Why isn't Opera for Linux in the Outdated website?
+The Linux version development of Opera has stopped in the version 12, so it's an outdated browser. We know that the new version is almost out, we will add the link when the version is public. -->
 
 ***
 
