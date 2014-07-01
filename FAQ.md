@@ -39,8 +39,6 @@ We'll keep you posted as soon as we have languages available!
 #### — Minified  files
 We recommend the use of the outdatedBrowser.min.css and outdatedBrowser.min.js files for Production, but we have at your disposal the unminify versions: outdatedBrowser.css and outdatedBrowser.js
 
-<!--#### — Why isn't Opera for Linux in the Outdated website?
-The Linux version development of Opera has stopped in the version 12, so it's an outdated browser. We know that the new version is almost out, we will add the link when the version is public. -->
 
 ***
 
@@ -48,3 +46,5 @@ The Linux version development of Opera has stopped in the version 12, so it's an
 ##### Enjoy and feel free to give us your opinion on how we can do this better, or what we are doing wrong on Github. 
 
 
+<!--#### — Why isn't Opera for Linux in the Outdated website?
+The Linux version development of Opera has stopped in the version 12, so it's an outdated browser. We know that the new version is almost out, we will add the link when the version is public. -->
