@@ -29,6 +29,8 @@ We don't force the users to update, this tool is just to make them aware that th
 #### — What about the mobile version? WTF is this Keep Calm stuff?
 It's humor ;) This tool was thought to the desktop browser community because the mobile browsers vary too much. Mobile version is now accessible for the ones who want to check the website. As the mobile updates are different, and usually the mobile versions of the websites are already a striped down version website from all the fancy artillery that we like to use on desktop, the outdatedbrowser for mobile is not that relevant for the problem that this tool tries to solve. If the community keeps on requesting this update, we will consider to develop it.
  
+#### — WordPress 
+eblynprado did a plugin of Outdated Browser specially for WordPress. You can get it and and make any report or suggestion here: [wp-outdated-browser](https://github.com/deblynprado/wp-outdated-browser)
 
 #### — Translations
 The translation is finally available for anyone who is willing to participate: <br>
