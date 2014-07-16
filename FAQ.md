@@ -18,6 +18,10 @@ They can use chrome, or FF, or Opera. Again our task is not to solve the browser
 Yes, this plugin works in IE6+ versions (we had no chance to test it on <IE6)
 
 
+#### — The plugin is not working!
+Make sure there aren't any javascript errors in your code before calling outdatedbrowser plugin, specially in older browsers (sometimes those errors only show up in older browsers while in modern browsers you don't have any error message — always test your site). Try this: call outdatedBrowser.min.js and the function outdatedBrowser({.....}), before any other scripts you have!
+
+
 #### — What IE browsers do you detect?
 Actually we detect CSS properties, and correlate with IE support. The plugin can detect IE8+ browsers, bellow that we don't make any distinction, after all they are all outdated.
 
@@ -41,8 +45,6 @@ We'll keep you posted as soon as we have languages available!
 #### — Minified  files
 We recommend the use of the outdatedBrowser.min.css and outdatedBrowser.min.js files for Production, but we have at your disposal the unminify versions: outdatedBrowser.css and outdatedBrowser.js
 
-#### — The plugin is not working
-Make sure there aren't any javascript errors in your code before calling outdatedbrowser plugin, specially in older browsers (sometimes those errors only show up on older browsers while in modern browsers you don't have any error message — always test your site). Try this: call outdatedBrowser.min.js and the function outdatedBrowser({.....}), before any other scripts you have!
 
 ***
 
