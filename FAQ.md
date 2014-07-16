@@ -41,6 +41,8 @@ We'll keep you posted as soon as we have languages available!
 #### — Minified  files
 We recommend the use of the outdatedBrowser.min.css and outdatedBrowser.min.js files for Production, but we have at your disposal the unminify versions: outdatedBrowser.css and outdatedBrowser.js
 
+#### — The plugin is not working
+Make sure there aren't any javascript errors in your code, before calling outdatedbrowser plugin, specially in older browsers. Try this: call outdatedBrowser.min.js and the function outdatedBrowser({.....}), before any other scripts you have!
 
 ***
 
