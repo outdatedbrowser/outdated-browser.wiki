@@ -43,10 +43,10 @@ We'll keep you posted as soon as we have languages available!
 We recommend the use of the outdatedBrowser.min.css and outdatedBrowser.min.js files for Production, but we have at your disposal the unminify versions: outdatedBrowser.css and outdatedBrowser.js
 
 #### — WordPress 
-Deblyn Prado did a plugin of Outdated Browser specially for WordPress. You can get it and and make any report or suggestion here: [wp-outdated-browser](https://github.com/deblynprado/wp-outdated-browser)
+Deblyn Prado did a plugin of Outdated Browser specially for WordPress. You can get it and make any report or suggestion here: [wp-outdated-browser](https://github.com/deblynprado/wp-outdated-browser)
 
 #### — Ruby Gem
-[outdatedbrowser_rails](https://github.com/luisalima/outdatedbrowser_rails) by Luisa Lima
+Luisa Lima did a gem for including outdated-browser in the Rails asset pipeline. Get it and make any report or suggestion here: [outdatedbrowser_rails](https://github.com/luisalima/outdatedbrowser_rails) by 
 
 ***
 
