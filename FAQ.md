@@ -46,7 +46,7 @@ We recommend the use of the outdatedBrowser.min.css and outdatedBrowser.min.js f
 Deblyn Prado did a plugin of Outdated Browser specially for WordPress. You can get it and make any report or suggestion here: [wp-outdated-browser](https://github.com/deblynprado/wp-outdated-browser)
 
 #### — Ruby Gem
-Luisa Lima did a gem for including outdated-browser in the Rails asset pipeline. Get it and make any report or suggestion here: [outdatedbrowser_rails](https://github.com/luisalima/outdatedbrowser_rails) by 
+Luisa Lima did a gem for including outdated-browser in the Rails asset pipeline. Get it and make any report or suggestion here: [outdatedbrowser_rails](https://github.com/luisalima/outdatedbrowser_rails)
 
 ***
 
