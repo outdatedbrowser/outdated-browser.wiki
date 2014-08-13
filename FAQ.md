@@ -21,6 +21,9 @@ Yes, this plugin works in IE6+ versions (we had no chance to test it on <IE6)
 #### — The plugin is not working in older browsers!
 Make sure there aren't any javascript errors in your code before calling outdatedbrowser plugin, specially in older browsers (sometimes those errors only show up in older browsers while in modern browsers you don't have any error message — always test your site). Try this: call outdatedbrowser.min.js and the function outdatedbrowser({.....}), before any other scripts you have!
 
+#### — Went to the website outdatedbrowser.com and I get a message saying that my browser is outdated, when it's not!
+
+No! You do not get any message in the website! The website does not check if you have an outdated browser, is the plugin that does that. Read carefully what it says in the website, specially the project link:  http://outdatedbrowser.com/project
 
 #### — What IE browsers do you detect?
 Actually we detect CSS properties, and correlate with IE support. The plugin can detect IE8+ browsers, bellow that we don't make any distinction, after all they are all outdated.
