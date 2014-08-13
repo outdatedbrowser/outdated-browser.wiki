@@ -23,7 +23,8 @@ Make sure there aren't any javascript errors in your code before calling outdate
 
 #### — Went to the website outdatedbrowser.com and I get a message saying that my browser is outdated, when it's not!
 
-No! You do not get any message in the website! The website does not check if you have an outdated browser, is the plugin that does that. Read carefully what it says in the website, specially the project link:  http://outdatedbrowser.com/project
+No! You do not get any message in the website! The website does not check if you have an outdated browser,
+it's the plugin that you embed on your current project that does that. Read carefully what it says in the website, specially the project link:  http://outdatedbrowser.com/project
 
 #### — What IE browsers do you detect?
 Actually we detect CSS properties, and correlate with IE support. The plugin can detect IE8+ browsers, bellow that we don't make any distinction, after all they are all outdated.
