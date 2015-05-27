@@ -7,7 +7,7 @@ We are all about graceful degradation for many years now, we just want to give y
 
 
 #### — What about all the other Browsers that are not listed?
-This tool doesn't try to cover all the available options of browsers, it's just a simplified website for the less techsavvy people: The clients that say "How Do I Do That" when you ask them to clean the cache of the browser or to update the browser. More options mean less focus so we decided to include all the browsers with >3% usage.
+This tool doesn't try to cover all the available options of browsers, it's just a simplified website for the less techsavvy people: The clients that say "How Do I Do That" when you ask them to clean the cache of the browser or to update the browser. More options mean less focus so we decided to include all the browsers with >= 1% usage.
 
 
 #### — And what about the users that have windows XP and can't use IE11?
