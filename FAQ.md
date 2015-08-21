@@ -10,13 +10,15 @@ We are all about graceful degradation for many years now, we just want to give y
 This tool doesn't try to cover all the available options of browsers, it's just a simplified website for the less techsavvy people: The clients that say "How Do I Do That" when you ask them to clean the cache of the browser or to update the browser. More options mean less focus so we decided to include all the browsers with >= 1% usage.
 
 
-#### — And what about the users that have windows XP and can't use IE11?
+#### — And what about the users that have windows XP and can't use IE11 or Edge?
 They can use chrome, or FF, or Opera. Again our task is not to solve the browser community problems, even the browser teams skip this, again this is tool for: the developer to inform when you need a certain version, the user to upgrade the browser easily.
 
 
-#### — Does outdated-browser works below Microsoft Edge ?
+#### — Does outdated-browser works below IE11 ?
 Yes, this plugin works in IE6+ versions (we had no chance to test it on <IE6)
 
+#### — Can we target IE11?
+At the moment the property 'transform-style: preserve-3d' is not very reliable (there are reports of false positives in some OS/Browsers), and there is no other property that we can differentiate from Edge. So as soon there is a update on Edge of a property not supported by IE11 ( filter, object-fit, etc) we will update the plugin  
 
 #### — The plugin is not working in older browsers!
 Make sure there aren't any javascript errors in your code before calling outdatedbrowser plugin, specially in older browsers (sometimes those errors only show up in older browsers while in modern browsers you don't have any error message — always test your site). Try this: call outdatedbrowser.min.js and the function outdatedbrowser({.....}), before any other scripts you have!
