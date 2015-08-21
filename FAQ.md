@@ -14,7 +14,7 @@ This tool doesn't try to cover all the available options of browsers, it's just 
 They can use chrome, or FF, or Opera. Again our task is not to solve the browser community problems, even the browser teams skip this, again this is tool for: the developer to inform when you need a certain version, the user to upgrade the browser easily.
 
 
-#### — Does outdated-browser works below IE11 ?
+#### — Does outdated-browser works below Microsoft Edge ?
 Yes, this plugin works in IE6+ versions (we had no chance to test it on <IE6)
 
 
