@@ -58,13 +58,15 @@ Deblyn Prado did a plugin of Outdated Browser specially for WordPress. You can g
 #### — Ruby Gem
 Luisa Lima did a gem for including outdated-browser in the Rails asset pipeline. Get it and make any report or suggestion here: [outdatedbrowser_rails](https://github.com/luisalima/outdatedbrowser_rails)
 
+##### The OutdatedBrowser.com website source code is open source?
+No, only the plugin usage is open source, not the website. 
+
+
 ***
 
 
 ##### Enjoy and feel free to give us your opinion on how we can do this better, or what we are doing wrong on Github. 
 
-##### The OutdatedBrowser.com website source code is open source?
-No, only the plugin usage is open source, not the website. 
 
 <!--#### — Why isn't Opera for Linux in the Outdated website?
 The Linux version development of Opera has stopped in the version 12, so it's an outdated browser. We know that the new version is almost out, we will add the link when the version is public. -->
