@@ -58,7 +58,7 @@ Deblyn Prado did a plugin of Outdated Browser specially for WordPress. You can g
 #### — Ruby Gem
 Luisa Lima did a gem for including outdated-browser in the Rails asset pipeline. Get it and make any report or suggestion here: [outdatedbrowser_rails](https://github.com/luisalima/outdatedbrowser_rails)
 
-##### The OutdatedBrowser.com website source code is open source?
+#### — The OutdatedBrowser.com website source code is open source?
 No, only the plugin usage is open source, not the website. 
 
 
