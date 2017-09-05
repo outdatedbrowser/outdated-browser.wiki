@@ -64,7 +64,7 @@ Luisa Lima did a gem for including outdated-browser in the Rails asset pipeline.
 ##### Enjoy and feel free to give us your opinion on how we can do this better, or what we are doing wrong on Github. 
 
 ##### The OutdatedBrowser.com website source code is open source?
-The OutdatedBrowser.com website source code is open source?
+No, only the plugin usage is open source, not the website. 
 
 <!--#### — Why isn't Opera for Linux in the Outdated website?
 The Linux version development of Opera has stopped in the version 12, so it's an outdated browser. We know that the new version is almost out, we will add the link when the version is public. -->
